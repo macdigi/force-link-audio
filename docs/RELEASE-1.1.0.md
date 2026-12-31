@@ -1,7 +1,8 @@
 ## Force Link Audio 1.1.0 — OpenMPC add-in
 
 Publish the Force's stereo main mix as a Link Audio channel while keeping the
-Force standalone. By Mac Digi / Rare Data, originally built for the COMPA project.
+Force standalone. By Mac Digi / Rare Data, originally built for [COMPA](https://raredata.net/compa).
+The add-in works with any compatible Link Audio receiver. COMPA is optional.
 
 This release adds the OpenMPC catalog package and shared installer. The audio tap
 stays small; the Link Audio publisher remains a separate process and now exits

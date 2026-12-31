@@ -7,7 +7,9 @@ Computer Mode, nothing flashed.
 Any Link Audio receiver picks it up: Ableton Live, an iPad, or another machine
 on the same network.
 
-A MockbaMod addon. Free and GPL.
+I built Force Link Audio to connect my Force to [COMPA](https://raredata.net/compa)
+on iPad. It started as a MockbaMod addon and is also available through
+OpenMPC. Both versions are free under the GPL and work without COMPA.
 
 ---
 

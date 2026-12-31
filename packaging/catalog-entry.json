@@ -4,15 +4,11 @@
   "author": "Mac Digi / Rare Data",
   "repo": "macdigi/force-link-audio",
   "kind": "addin",
-  "style": "network-audio",
-  "tags": [
-    "link-audio",
-    "network-audio",
-    "recording",
-    "compa"
-  ],
+  "style": "audio",
+  "tags": ["link-audio", "network-audio", "recording"],
   "license": "GPL-2.0-or-later",
-  "summary": "Publish the Force stereo main mix to Link Audio receivers on your trusted LAN while staying standalone. Disable the legacy Force Link Audio addon first. Off until enabled in settings; no remote-control server. Other MPC hardware is unverified.",
+  "summary": "Publish the Force stereo main mix to Link Audio receivers on your trusted LAN while staying standalone. Built for COMPA but works with any compatible receiver. Disable the legacy Force Link Audio addon first. Off until enabled in settings, with no remote-control server. Other MPC hardware is unverified.",
+  "homepage": "https://raredata.net/compa",
   "asset_pattern": "*-mpc-armv7.zip",
   "flags_reviewed": [
     "network",
